@@ -1,2 +1,2 @@
-# CLOUDSTREAM-REPOSITORY
-REPOSITORY FOR CLOUDSTREAM
+plugins/Streamingcommunity/manifest.jsor
+
